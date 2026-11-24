@@ -18,6 +18,10 @@ PRONUNCIACION = {
     "wifi": "güifi",
     "whatsapp": "guasap",
     "facebook": "feisbuk",
+    "hijo": "ijjjo",      # el modelo pronuncia mal /x/ en "hijo"; con tres j sale bien
+    "hija": "ijjja",
+    "hijos": "ijjjos",
+    "hijas": "ijjjas",
 }
 
 # Pausas EXACTAS en segundos, insertadas como silencio digital entre frases.
